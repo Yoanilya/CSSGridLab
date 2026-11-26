@@ -1,0 +1,17 @@
+Entregable - Laboratorio: CSS Grid y Selectores Básicos
+
+Paso 1 — Análisis de selectores CSS en `css/custom.css`:
+
+1. `nav a { ... }` (selector descendiente):
+   Afecta únicamente a los elementos `<a>` que se encuentran dentro de una etiqueta `<nav>` (a cualquier nivel de anidamiento). En `index.html`, aplica a los cuatro enlaces con iconos de redes sociales y al enlace "A la tiendita en avión", sin afectar enlaces que pudieran existir fuera del `<nav>`.
+
+2. `nav, a { ... }` (selector de lista / agrupación):
+   La coma separa selectores independientes, por lo que afecta tanto al elemento `<nav>` como a **todos** los elementos `<a>` de toda la página (estén o no dentro de `<nav>`).
+
+3. `.l, .o, .v, .e, .r { ... }` (selector de lista de clases):
+   Afecta a todos los elementos que tengan cualquiera de las clases `l`, `o`, `v`, `e` o `r`. En `index.html`, aplica los estilos compartidos (color blanco, sombra, texto centrado, tamaño de fuente y `line-height`) a los cinco `<div>` que forman las letras L, O, V, E, R dentro de `.grid`.
+
+Paso 1.4 — ¿Qué hace la propiedad `filter` en `nav a img` y qué filtros usaría en mis fotos?
+Respuesta:
+La propiedad `filter` aplica efectos gráficos (como brillo, contraste, desenfoque, saturación o inversión de color) directamente sobre un elemento antes de renderizarlo. En la regla `nav a img { filter: brightness(0) invert(1); }`, primero `brightness(0)` convierte todos los píxeles de los iconos en negro puro y después `invert(1)` invierte el negro a blanco puro, logrando que los iconos de redes sociales se vean completamente blancos sobre el fondo degradado del navbar sin necesidad de editar los archivos PNG. Al comentarla, los iconos regresan a su color negro original.
+En fotografías personales o de producto usaría filtros como `contrast()` y `saturate()` para realzar colores, `brightness()` para ajustar exposición, `grayscale()` o `sepia()` para efectos artísticos y `drop-shadow()` para destacar imágenes con fondo transparente.
